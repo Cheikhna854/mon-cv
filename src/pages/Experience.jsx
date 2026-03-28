@@ -2,16 +2,18 @@ import html from "../assets/techno/html.png";
 import css from "../assets/techno/css.png";
 import js from "../assets/techno/js.png";
 import react from "../assets/techno/react.png";
-import node from "../assets/techno/node-js.png";
-import tailwind from "../assets/techno/tailwind.png";
-import ts from "../assets/techno/typescript.svg";
+import figma from "../assets/techno/figma.png";
+import ps from "../assets/techno/photoshop.png";
+import ai from "../assets/techno/illustrator.png";
+import php from "../assets/techno/php.png";
+import laravel from "../assets/techno/laravel.png";
 
-import p1 from "../assets/projects/1.png";
-import p2 from "../assets/projects/2.png";
-import p3 from "../assets/projects/3.png";
 import p4 from "../assets/projects/4.png";
 import p5 from "../assets/projects/5.png";
 import p6 from "../assets/projects/6.png";
+import p7 from "../assets/projects/7.png";
+import p8 from "../assets/projects/8.png";
+import p9 from "../assets/projects/9.png";
 
 const Experience = () => {
   const skills = [
@@ -19,21 +21,20 @@ const Experience = () => {
     { name: "CSS", logo: css },
     { name: "JavaScript", logo: js },
     { name: "React", logo: react },
-    { name: "Node.js", logo: node },
-    { name: "Tailwind", logo: tailwind },
-    { name: "TypeScript", logo: ts },
-    { name: "Figma", logo: null },
-    { name: "Photoshop", logo: null },
-    { name: "Illustrator", logo: null },
+    { name: "Figma", logo: figma },
+    { name: "Photoshop", logo: ps },
+    { name: "Illustrator", logo: ai },
+    { name: "PHP", logo: php },
+    { name: "Laravel", logo: laravel },
   ];
 
   const projects = [
-    { id: 1, title: "Projet moderne", image: p1 },
-    { id: 2, title: "Interface e-commerce", image: p2 },
-    { id: 3, title: "Dashboard analytique", image: p3 },
     { id: 4, title: "Landing page", image: p4 },
     { id: 5, title: "Application mobile", image: p5 },
     { id: 6, title: "Plateforme SaaS", image: p6 },
+    { id: 7, title: "Portfolio personnel", image: p7 },
+    { id: 8, title: "Site vitrine", image: p8 },
+    { id: 9, title: "Blog moderne", image: p9 },
   ];
 
   return (

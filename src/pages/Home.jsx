@@ -11,7 +11,7 @@ const Home=()=>{
                  Cheikhna Cheikh <br /><span> Abass Mbaye </span> </h1>
 
                  <p>Je suis un développeur fullstack <br /> 
-                 avec 2ans d'éxpérience, utilisant React <br /> et Node.js. 
+                 avec 2ans d'éxpérience. <br /> 
                  Contactez-moi si vous avez besoin de mes services.
                  </p>
 

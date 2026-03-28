@@ -1,10 +1,11 @@
 import { NavLink } from "react-router-dom";
+import img from "../assets/logo2.jpg";
 
 const Navbar = () => {
    return (
       <>
          <nav className="navbar">
-            <h1>LOGO</h1>
+            <img src={img} alt="Logo" width={40} height={40} style={{ borderRadius: "50%" }} />
             <div className="Navlink">
                <ul>
                   <li><NavLink to="/">Accueil</NavLink></li>

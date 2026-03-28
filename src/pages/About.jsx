@@ -1,4 +1,4 @@
-import img from "../assets/WhatsApp Image 2026-02-10 at 09.14.50.jpeg";
+import img from "../assets/Gemini_Generated_Image_j2rnfwj2rnfwj2rn.png";
 import { LetterText, Server, Megaphone } from "lucide-react";
 
 const About = () => {
