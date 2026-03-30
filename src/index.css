@@ -108,6 +108,44 @@ section {
   font-weight: 700;
 }
 
+.burger {
+  display: none;
+  background: transparent;
+  border: none;
+  color: #0f1324;
+  cursor: pointer;
+}
+
+.nav-mobile {
+  position: fixed;
+  top: 64px;
+  right: 0;
+  width: min(70vw, 320px);
+  height: calc(100vh - 64px);
+  background: #0f1324;
+  padding: 24px;
+  z-index: 30;
+  box-shadow: var(--shadow);
+}
+
+.nav-mobile ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.nav-mobile a {
+  color: var(--text);
+  text-decoration: none;
+  font-size: 1.05rem;
+}
+
+.nav-mobile a.active {
+  color: var(--accent);
+  font-weight: 700;
+}
+
 /* HOME */
 .flex {
   display: grid;
@@ -417,15 +455,18 @@ section {
 
 @media (max-width: 760px) {
   .navbar {
-    flex-direction: column;
+    flex-direction: row;
     gap: 10px;
-    border-radius: 24px;
-    padding-bottom: 16px;
   }
 
-  .Navlink ul {
+  .Navlink {
+    display: none;
+  }
+
+  .burger {
+    display: inline-flex;
+    align-items: center;
     justify-content: center;
-    gap: 14px;
   }
 
   .text {
