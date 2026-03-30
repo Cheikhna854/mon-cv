@@ -3,6 +3,7 @@ import Home from './pages/Home';
 import About from './pages/About';
 import Experience from './pages/Experience';
 import Contact from "./pages/Contact";
+import Detail from "./pages/Detail";
 import Layout from './composant/Layout';
 
 function App() {
@@ -14,6 +15,7 @@ function App() {
             <Route path="/" element={<Home />} />
             <Route path="/apropos" element={<About />} />
             <Route path="/projets" element={<Experience />} />
+            <Route path="/projets/:id" element={<Detail />} />
             <Route path="/contact" element={<Contact />} />
             <Route path="*" element={<Home />} />
           </Route>

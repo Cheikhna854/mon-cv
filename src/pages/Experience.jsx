@@ -14,6 +14,7 @@ import p6 from "../assets/projects/6.png";
 import p7 from "../assets/projects/7.png";
 import p8 from "../assets/projects/8.png";
 import p9 from "../assets/projects/9.png";
+import { NavLink } from "react-router-dom";
 
 const Experience = () => {
   const skills = [
@@ -72,19 +73,19 @@ const Experience = () => {
           <p>Presentation de mes relations et projets personnels.</p>
           <div className="projects">
             {projects.map((project) => (
-              <article key={project.id} className="project-card">
+              <NavLink to={`/projets/${project.id}`} key={project.id} className="project-card">
                 <img src={project.image} alt={project.title} />
                 <div className="project-info">
                   <h4>{project.title}</h4>
                   <span>UI/UX • Frontend • Backend</span>
                 </div>
-              </article>
+              </NavLink>
             ))}
           </div>
         </div>
       </div>
     </section>
-  );
+  )
 };
 
 export default Experience;

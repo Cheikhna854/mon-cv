@@ -1,3 +1,4 @@
+import { NavLink } from "react-router-dom";
 import img from "../assets/Gemini_Generated_Image_j2rnfwj2rnfwj2rn.png";
 import { LetterText, Server, Megaphone } from "lucide-react";
 
@@ -42,6 +43,9 @@ const About = () => {
             Etudiant en deuxieme annee de Licence 2, developpeur fullstack avec
             2 ans d'experience dans la creation d'applications web modernes.
           </p>
+          <NavLink className="about-cta" to="/detail/4">
+            Voir un projet
+          </NavLink>
           <div className="cards">
             {data.map((item) => (
               <div key={item.id} className="card">
