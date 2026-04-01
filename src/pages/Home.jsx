@@ -1,5 +1,6 @@
 import img from "../assets/WhatsApp Image 2026-02-10 at 09.14.49.jpeg";
-import { PhoneCall} from "lucide-react";
+import { PhoneCall } from "lucide-react";
+import Experience from "./Experience";
 const Home=()=>{
     return ( 
         <>
@@ -23,7 +24,7 @@ const Home=()=>{
             </div>
         </div>
         </section>
-        
+        <Experience />
         </>
      );
 }

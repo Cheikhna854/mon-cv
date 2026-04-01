@@ -367,9 +367,9 @@ section {
   font-size: 0.7rem;
   letter-spacing: 0.05rem;
 }
-/* fin */
+/* -----fin-------- */
 .img {
-              /* ✅ cache l'image dupliquée dans About */
+              
 }
 
 .projects {
@@ -410,6 +410,30 @@ section {
   color: var(--muted);
   font-size: 0.8rem;
   
+}
+
+/* Detail du projet */
+.detail {
+  padding: clamp(2rem, 6vw, 4rem) 6vw;
+}
+
+.box_detail {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 28px;
+  align-items: start;
+}
+
+.image_container {
+  max-width: 420px;
+  width: 100%;
+}
+
+.image_container img {
+  width: 100%;
+  height: auto;
+  border-radius: 18px;
+  object-fit: cover;
 }
 
 .contact-grid {
